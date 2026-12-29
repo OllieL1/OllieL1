@@ -1,6 +1,6 @@
-- Hi there 👋 My name is Ollie and I am a 4th Software Engineering student at the University of Glasgow.
+- Hi there 👋 My name is Ollie and I am a final year Software Engineering student at the University of Glasgow.
 - Here you can find the current projects I am working on, most notably:
-  - Atom Tasks - What started as a simple study tool for myself is now being built out with a friend to a fully fledged task management assistant. Here's hoping I can add the link to its release soon.
+  - [Studio](https://github.com/OllieL1/studio) - I have consistently looked to build study tools to aid my university work. After repeatedly swapping between different apps & trying to avoid premium subscriptions, I decided to build an all in one study management application. I write all my notes, track my time, all my tasks and my lectures. It is my every day power tool and it runs fully offline from a USB stick.
   - [Snippet](https://github.com/OllieL1/Snippet) - Another project with a friend, this one is more on the low level end. We are aiming to build a simple display that plugs into your computer and displays a *snippet* of useful information like system diagnostics, current media playing, upcoming calendar events etc.
   - [Switch](https://github.com/OllieL1/GUTS-T35) - A hackathon project I am particularly proud of, this was built in a team of four (but in reality three) in just 24 hours.
 - I'll try keep this updated, so stay tuned for more progress across these projects!
